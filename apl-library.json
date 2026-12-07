@@ -1,0 +1,20 @@
+{
+  "name": "cppclean",
+  "package": "cppclean",
+  "version": "1.0.0",
+  "title": "مكتبة cppclean — مكتبة cpp للغة APL للغة APL",
+  "description": "مكتبة cpp للغة APL. كلمات عربية للغة APL تلف حزمة cpp.",
+  "entry": "cppclean_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cppclean"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cppclean"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cppclean"
+}
